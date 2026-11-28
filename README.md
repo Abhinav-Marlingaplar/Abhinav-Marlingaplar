@@ -2,9 +2,7 @@
 
 # Abhinav Marlingaplar
 
-**B.Tech CS (AI & Data Science) · IIIT Kottayam · Pune, India**
-
-Interested in agentic AI, RAG, and making LLM systems reliable.
+**B.Tech CS @ IIIT Kottayam · R&D Intern @ Airspan Networks**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhinav-portfolio-nine-gules.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-marlingaplar1/)
