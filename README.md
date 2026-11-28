@@ -33,7 +33,7 @@ Interested in agentic AI, RAG, and making LLM systems reliable.
 
 **[StreamRAG](https://github.com/Abhinav-Marlingaplar/StreamRAG)** — Real-Time Streaming RAG System
 
-*React, FastAPI, Apache Kafka, PostgreSQL + pgvector, Sentence Transformers, Groq API, Docker*
+*React, FastAPI, Apache Kafka, PostgreSQL + pgvector, Docker*
 
 - Continuously ingests, processes, and indexes streaming data via Kafka without interrupting the running application.
 - Supports time-aware retrieval with temporal data versioning, so you can query historical state using `as-of` timestamps.
@@ -50,7 +50,7 @@ Interested in agentic AI, RAG, and making LLM systems reliable.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 - **Languages:** C++, Python, JavaScript, SQL
 - **AI/LLM:** RAG, Agentic AI, Multi-Agent Systems, LangGraph
