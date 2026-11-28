@@ -31,15 +31,19 @@ Interested in agentic AI, RAG, and making LLM systems reliable.
 
 ## Projects
 
-**[StreamRAG](https://github.com/<your-username>/<streamrag-repo>)** — Real-Time Streaming RAG System
+**[StreamRAG](https://github.com/Abhinav-Marlingaplar/StreamRAG)** — Real-Time Streaming RAG System
+
 *React, FastAPI, Apache Kafka, PostgreSQL + pgvector, Sentence Transformers, Groq API, Docker*
+
 - Continuously ingests, processes, and indexes streaming data via Kafka without interrupting the running application.
 - Supports time-aware retrieval with temporal data versioning, so you can query historical state using `as-of` timestamps.
 - React dashboard tracks ingestion, processing, and indexing states, with event simulation and evidence-grounded LLM answers.
 - 16/16 backend tests passing; **19–165 ms** publish-to-persistence latency in local integration tests.
 
 **[NLP Studio](https://nlp-studio.vercel.app)** — AI-Powered NLP Platform
+
 *MERN, Supabase pgvector, Groq API, Redis, JWT*
+
 - RAG document chatbot (MiniLM + pgvector) returning answers in 5–6 s after indexing, plus a paraphrasing engine and sentiment/urgency/NPS analytics.
 - Implemented Redis caching to improve response performance and reduce repeated retrieval overhead
 - Added Redis caching, JWT authentication with HTTP-only session cookies, and automatic token refresh for secure and efficient sessions
